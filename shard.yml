@@ -1,0 +1,10 @@
+name: ara3921
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Card Bill Scenarios — local scenario simulator for credit card with side-by-side comparison and charts (ARA 3921, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3921:
+    main: src/main.cr
