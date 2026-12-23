@@ -1,0 +1,33 @@
+{
+ "n": 3921,
+ "name": "Card Bill Scenarios",
+ "function": "local scenario simulator for credit card with side-by-side comparison and charts",
+ "palette": "#f472b6",
+ "layout": "pilltop",
+ "port": 39210,
+ "defaults": [
+  500.0,
+  450.0,
+  36.0,
+  1.0
+ ],
+ "result": [
+  7099.29,
+  5900.0,
+  1199.29,
+  12.0
+ ],
+ "inputs": [
+  "Starting amount",
+  "Monthly contribution",
+  "Assumed annual rate (%)",
+  "Years in the scenario"
+ ],
+ "outputs": [
+  "Final amount in the scenario",
+  "Total contributed by you",
+  "Growth from the assumed rate",
+  "Months simulated"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 A36 36 0 0 1 88 30 M92 76 A36 36 0 0 1 32 90\" fill=\"none\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M88 14 V32 H70 M32 106 V88 H50\" fill=\"none\" stroke=\"#f472b6\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+}
